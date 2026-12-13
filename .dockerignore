@@ -1,0 +1,13 @@
+**/node_modules
+**/.DS_Store
+.git
+claude
+data
+uploads
+backend-legacy
+frontend/dist
+frontend/build
+*.db
+*.db-*
+*.sql
+.env

@@ -1,0 +1,12 @@
+{
+  "name": "lexsuite",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm run --parallel \"/^dev:/\"",
+    "dev:frontend": "pnpm --filter ./frontend dev",
+    "dev:backend": "cd backend && go run ./cmd/server",
+    "build": "pnpm --filter ./frontend build",
+    "start": "cd backend && go run ./cmd/server"
+  }
+}

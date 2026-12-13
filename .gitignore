@@ -1,0 +1,11 @@
+node_modules/
+frontend/build/
+data/
+*.db-shm
+*.db-wal
+*.db
+.env
+.DS_Store
+uploads/
+*.sql
+backend-legacy/node_modules/

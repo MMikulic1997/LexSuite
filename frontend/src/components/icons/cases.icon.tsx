@@ -1,0 +1,73 @@
+export const IconCases = () => {
+  return (
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 18 18"
+      fill="none"
+      aria-hidden="true"
+    >
+      <line
+        x1="9"
+        y1="2.5"
+        x2="9"
+        y2="15.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+      <line
+        x1="4"
+        y1="5.5"
+        x2="14"
+        y2="5.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+      <line
+        x1="4"
+        y1="5.5"
+        x2="4"
+        y2="10.5"
+        stroke="currentColor"
+        strokeWidth="1.2"
+        strokeLinecap="round"
+      />
+      <line
+        x1="14"
+        y1="5.5"
+        x2="14"
+        y2="10.5"
+        stroke="currentColor"
+        strokeWidth="1.2"
+        strokeLinecap="round"
+      />
+      <path
+        d="M2 10.5 Q4 14 6 10.5"
+        stroke="currentColor"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+        fill="currentColor"
+        fillOpacity="0.18"
+      />
+      <path
+        d="M12 10.5 Q14 14 16 10.5"
+        stroke="currentColor"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+        fill="currentColor"
+        fillOpacity="0.18"
+      />
+      <line
+        x1="7"
+        y1="15.5"
+        x2="11"
+        y2="15.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+};
